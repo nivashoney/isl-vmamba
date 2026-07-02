@@ -1,0 +1,6 @@
+train/
+best_model.pth
+.venv/
+__pycache__/
+*.pyc
+*.pth
